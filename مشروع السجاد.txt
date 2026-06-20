@@ -1,0 +1,247 @@
+مشروع السجاد 
+html 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css"/>
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <img src="z.png" alt="layan logo" width="60"/> 
+        <nav class="navigation">
+            <ul>
+                <li><a href="#AboutMyStore">About My Store</a></li>
+                <li><a href="#myworks">My Store</a></li>
+                <li><a href="#contactme">contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <hr  />
+    <section class="hero">
+        <div class="heroSub">
+            <h1 class="name">I'm Layan Badran</h1>
+            <h1 class="title">Carpet Store</h1>
+            <div class="heroBtns">
+                <a class="hireMe" href="#contactme">Contact Us</a>
+            </div>
+        </div>
+        <img src="a.png" alt="hero image" class="heroimg" width="400" height="400"/>
+    </section>
+
+    <section class="AboutMyStore" id="AboutMyStore">
+        <img src="s.png" alt="About My Image" class="About My Image">
+        <div class="textcontainer">
+            <div class="texttitle">
+                <h1 class="about name">About</h1>
+                <h1 class="about title">MyStore</h1>
+                <img src="n.png" alt="stare" class="stare" width="50"/>
+            </div>
+            <p class="aboutMePar">
+We offer modern mats, practical and elegant runner carpets,
+and uniquely designed carpet pieces to suit all tastes.
+High quality, long-lasting colors, and precise craftsmanshipto 
+add warmth and elegance to every space in your home.
+
+            </p>
+        </div>
+    </section>
+    <section class="myworks" id="myworks" >
+        <div class="workscontainer">
+            <div class="projecttitle">
+                <h1 class="about name">My recent</h1>
+                <h1 class="about title">works</h1>
+            </div>   <ul>
+                <li>  <a href="www.linkedin.com/in/layan-badran-842736363" target="_blank"> <img src="m.png" alt="landing page" width="150"> </a>  </li>
+                <li>  <a href=""target="_blank"> <img src="w (2).png" alt="wep app" width="150"> </a>  </li>
+                <li>  <a href=""target="_blank"> <img src="e.png" alt="app" width="150"> </a>  </li>
+            </ul>   </div>
+    </section>
+    <section class="contactcontainer" id="contactme">
+        <div class="contacttitle">
+            <h1 class="about name">Contact</h1>
+            <h1 class="about title">Me</h1>
+        </div>
+        <div class="contact">
+            <div class="emailandphone">
+                <img src="o.png" alt="email logo" width="30">
+                <a href="layanbadran633@gmail.com">
+                    <h3>layanbadran633@gmail.com</h3>
+                </a>
+            </div>
+            <div class="emailandphone">
+                <img src="lin.png" alt="linkedin logo" width="30">
+                <a href="www.linkedin.com/in/layan-badran-842736363">
+                    <h3>www.linkedin.com/in/layan-badran-842736363</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+    <hr>
+    <footer> <p>Don't Be Ashamed To Learn<br>Layan Badran</p></footer>
+</body>
+</html>
+
+
+css
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    background-color: rgba(225, 181, 127, 0.901);
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem auto;
+    max-width: 1200px;
+}
+.navigation ul{
+    display: flex;
+    list-style-type: none;
+    gap:2rem;
+}
+.navigation a{
+    text-decoration: none;
+    color:rgb(93, 84, 72);
+}
+.navigation a:hover{
+    color:rgb(240, 156, 0);
+}
+hr{
+    opacity: 40%;
+    color:rgb(93, 84, 72);
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem auto;
+    max-width: 1200px;
+}
+.arrow{
+    position:absolute;
+    transform: translate(-9rem) translateY(3rem);
+}
+.heroSub{
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+.name{
+    font-size: 3rem;
+   color:rgb(93, 84, 72);
+}
+.title{
+    font-size: 3rem;
+    color:rgb(240, 156, 0);
+}
+.hireMe{
+    background-color: rgb(93, 84, 72);
+    color: rgb(240, 156, 0);
+    border-radius: 24px;
+    text-decoration: none;
+    padding: 0.29rem 1.5rem;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+}
+.AboutMyStore{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem auto;
+    max-width: 1200px;
+    gap:10rem;
+}
+.textcontainer{
+    display: flex;
+    flex-direction:column;
+}
+.texttitle{
+    display: flex;
+    align-items: center;
+    gap:5px;
+    font-size: 2rem;
+}
+.aboutMePar{
+    text-align: justify;
+    color:rgb(93, 84, 72);
+}
+.workscontainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: left;
+    margin: 5rem auto;
+    max-width: 1200px;
+}
+.projecttitle{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 5px;
+    font-size: 2rem;
+}
+.myworks ul{
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    justify-content: space-between;
+}
+.myworks li{
+    border-radius: 16px;
+    background-color: rgb(240, 156, 0);
+    backdrop-filter: blur(4px);
+    padding: 1rem 4rem;
+}
+.myworks li img{
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    transition: transform 0.2s;
+}
+.myworks li:hover{
+    transform: scale(1.3);
+}
+.contactcontainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    gap: 2rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+}
+.contacttitle{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+.contact{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5rem;
+    gap: 20rem;
+}
+.emailandphone{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+footer{
+    color:rgb(93, 84, 72);
+    padding: 2rem;
+    text-align: center;
+}
